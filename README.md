@@ -1,4 +1,4 @@
-# Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
+<img width="1233" height="713" alt="image" src="https://github.com/user-attachments/assets/411d23f8-bb9f-449e-951b-74bb93392bb7" /># Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
 
 ## AIM
 
@@ -24,21 +24,9 @@ To sketch the given drawing with dimensions using fusion 360 tool.
 9. Switch to Drawing mode and select the ISO standard.
 10. Save the completed drawing.
 
+<img width="1233" height="713" alt="image" src="https://github.com/user-attachments/assets/120597a6-d00f-409d-a82c-20987f622d4f" />
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
-
-
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
-
-
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
-
-
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
-
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+<img width="1337" height="872" alt="image" src="https://github.com/user-attachments/assets/ae8a2db3-8fbb-4a1f-8f86-97a6aa210447" />
 
 
 ## SKETCHS
