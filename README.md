@@ -1,4 +1,4 @@
-<img width="1233" height="713" alt="image" src="https://github.com/user-attachments/assets/411d23f8-bb9f-449e-951b-74bb93392bb7" /># Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
+# Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
 
 ## AIM
 
